@@ -3,7 +3,6 @@
 </p>
 
 <h1 align="center">WILDBOUND</h1>
-
 <p align="center">
   <b>Swing, leap and slide through an endless jungle that fights back.</b><br>
   A 3D jungle adventure with a global leaderboard, played right in your browser.
