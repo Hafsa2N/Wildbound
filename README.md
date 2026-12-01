@@ -163,7 +163,6 @@ Open **http://localhost:5173/Wildbound/**. The game works without the leaderboar
 
 ## Roadmap
 
-- [x] Global leaderboard
 - [ ] Sound and music
 - [ ] Touch controls for phones and tablets
 - [ ] More worlds: Azure Riverlands, the Canopy, the Forgotten Temple
