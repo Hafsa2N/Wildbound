@@ -1,7 +1,7 @@
 <p align="center">
   <img src="docs/screenshots/banner.jpg" alt="WILDBOUND - a ring-tailed lemur on a jungle trail" width="100%">
 </p>
-
+ 
 <h1 align="center">WILDBOUND</h1>
 <p align="center">
   <b>Swing, leap and slide through an endless jungle that fights back.</b><br>
