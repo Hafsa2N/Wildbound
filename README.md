@@ -175,5 +175,4 @@ Created by **[Hafsa2N](https://github.com/Hafsa2N)**.
 Built with [three.js](https://threejs.org/), [Vite](https://vitejs.dev/), [Express](https://expressjs.com/) and [PostgreSQL](https://www.postgresql.org/).
 
 ## License
-
 No license has been chosen yet, so all rights are reserved by default.
